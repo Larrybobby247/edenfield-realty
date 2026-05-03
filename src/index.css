@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@theme {
+    --color-primary: #013220;
+    --color-secondary: #FFFFFF;
+    --color-accent: #D4AF37;
+    --color-button: #1B5E20;
+    --color-primary-light: #024d32;
+    --color-accent-light: #e5c158;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-button text-white px-6 py-3 rounded-lg font-semibold hover:bg-primary-light transition-all duration-300 shadow-lg hover:shadow-xl;
+  }
+  .btn-secondary {
+    @apply bg-transparent border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-primary transition-all duration-300;
+  }
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 xl:px-16 2xl:px-24;
+  }
+  .gold-underline {
+    position: relative;
+  }
+  .gold-underline::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background-color: #D4AF37;
+    border-radius: 2px;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  }
+  .bg-gradient-dark {
+    background: linear-gradient(135deg, #013220 0%, #024d32 100%);
+  }
+}
