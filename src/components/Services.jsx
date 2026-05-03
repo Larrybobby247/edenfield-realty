@@ -10,7 +10,7 @@ const Services = () => {
     <section id="services" className="py-20 md:py-28 bg-gray-50">
       <div className="section-padding max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <span className="text-accent font-semibold text-sm tracking-wider uppercase">What We Offer</span>
+          <span className="text-accent font-semibold text-sm tracking-wider uppercase">What We Offer</span><br />
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-primary mt-2 gold-underline inline-block">
             Our Services
           </h2>

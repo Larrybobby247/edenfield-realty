@@ -23,7 +23,7 @@ const About = () => {
           </div>
 
           <div>
-            <span className="text-accent font-semibold text-sm tracking-wider uppercase">About Us</span>
+            <span className="text-accent font-semibold text-sm tracking-wider uppercase">About Us</span><br />
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-primary mt-2 mb-6 gold-underline inline-block">
               Who We Are
             </h2>

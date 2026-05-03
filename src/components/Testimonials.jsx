@@ -20,7 +20,7 @@ const Testimonials = () => {
 
       <div className="section-padding max-w-7xl mx-auto relative z-10">
         <div className="text-center mb-16">
-          <span className="text-accent font-semibold text-sm tracking-wider uppercase">Testimonials</span>
+          <span className="text-accent font-semibold text-sm tracking-wider uppercase">Testimonials</span><br />
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-white mt-2 gold-underline inline-block">
             What Our Clients Say
           </h2>
